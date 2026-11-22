@@ -1,0 +1,24 @@
+name: PyShip-Starter Syntax & Worker CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify-core:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.10", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ matrix.python-version }}
+    - name: Verify worker & path resolver
+      run: |
+        python -m py_compile core/paths.py core/worker.py app/starter_window.py
+        python -c "from core.worker import BackgroundWorker, sample_batch_job; import time; w=BackgroundWorker(); w.start(sample_batch_job, total_steps=3, step_delay=0.01); time.sleep(0.2); evs=w.drain_events(); assert any(e[0]=='done' for e in evs); print('CI Passed:', len(evs), 'events')"

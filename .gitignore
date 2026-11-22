@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+build_temp/
+dist/
+exports/
+*.spec
+*.zip
+.DS_Store
