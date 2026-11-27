@@ -2,7 +2,7 @@
 """
 PyShip-Starter (Free Open-Core Edition)
 Demonstrates non-blocking background worker + CustomTkinter dark-mode shell.
-Upgrade to PyShip-Kit Pro for JSON Auto-i18n (EN/ZH/JA), Offline HMAC + Gumroad Licensing,
+Upgrade to PyShip-Kit Pro for JSON Auto-i18n (EN/ZH/JA), Ed25519-Signed Offline Keys + Gumroad Licensing,
 Feature Gating, Persistent AppData Config, and 1-Click PyInstaller Packager.
 """
 import sys

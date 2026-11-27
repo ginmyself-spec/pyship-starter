@@ -29,8 +29,8 @@ Upgrade to **PyShip-Kit Pro** to save 40+ hours of repetitive commercial plumbin
 | **PyInstaller `_MEIPASS` Safe Path Resolver** | ✅ | ✅ | ✅ |
 | **Multi-Tab Dark/Light App Shell + OS AppData Config** | ❌ | ✅ | ✅ |
 | **JSON Auto-i18n Engine (EN / 繁中 / 日本語 Hot-Swap)** | ❌ | ✅ | ✅ |
-| **Offline HMAC-SHA256 Licensing (w/ Expiry) + CLI Keygen** | ❌ | ✅ | ✅ |
-| **Gumroad License API Verifier + Built-in Feature Gating** | ❌ | ✅ | ✅ |
+| **Offline Ed25519-Signed Licensing (w/ Expiry) + CLI Keygen** | ❌ | ✅ | ✅ |
+| **Gumroad License Verification (Refund Checks, Activation Limit) + Feature Gating** | ❌ | ✅ | ✅ |
 | **1-Click Zero-Crash PyInstaller Builder (`build_app.py`)** | ❌ | ✅ | ✅ |
 | **Bilingual Interactive Sales Landing Page Template** | ❌ | ❌ | ✅ |
 | **Unlimited Client Projects & Team Seat License** | ❌ | Personal | ✅ **Studio / Agency** |
