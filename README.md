@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
 ![GUI](https://img.shields.io/badge/GUI-CustomTkinter%20Non--Blocking-success.svg)
-![License](https://img.shields.io/badge/license-MIT%20%2F%20Commercial-orange.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ![PyShip-Kit Preview](docs/preview.png)
 
@@ -37,3 +37,10 @@ Upgrade to **PyShip-Kit Pro** to save 40+ hours of repetitive commercial plumbin
 
 👉 **[Try the Interactive Live Preview Here](https://ginmyself-spec.github.io/pyship-starter/)**  
 👉 **[Download Free Starter ($0) or Upgrade to PyShip-Kit Pro ($49 / $99)](https://siaojiemyself.gumroad.com/l/pyship-kit)**
+
+
+## 📄 License
+
+PyShip-Starter (this repository) is released under the [MIT License](LICENSE).
+
+PyShip-Kit Pro and Studio Edition are separate paid products sold on Gumroad under a commercial license. Their source code is **not** included in this repository.
