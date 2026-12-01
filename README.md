@@ -5,7 +5,7 @@
 ![GUI](https://img.shields.io/badge/GUI-CustomTkinter%20Non--Blocking-success.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-![PyShip-Kit Preview](docs/preview.png)
+![PyShip-Starter demo: a background job runs with live progress, then cancels cleanly](docs/demo.gif)
 
 **Stop fighting Tkinter UI freezes and PyInstaller `FileNotFoundError` crashes when shipping desktop tools.**
 
@@ -22,6 +22,8 @@ python app/starter_window.py
 ## 💎 Want the Complete Commercial Monetization Boilerplate? (`PyShip-Kit Pro`)
 
 Upgrade to **PyShip-Kit Pro** to save 40+ hours of repetitive commercial plumbing:
+
+![PyShip-Kit Pro app shell](docs/preview.png)
 
 | Module / Capability | PyShip-Starter (This Repo) | 🚀 PyShip-Kit Pro ($49) | 🏢 Studio Edition ($99) |
 | :--- | :---: | :---: | :---: |
