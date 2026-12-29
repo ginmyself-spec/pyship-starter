@@ -33,9 +33,9 @@ Upgrade to **PyShip-Kit Pro** to save 40+ hours of repetitive commercial plumbin
 | **JSON Auto-i18n Engine (EN / 繁中 / 日本語 Hot-Swap)** | ❌ | ✅ | ✅ |
 | **Offline Ed25519-Signed Licensing (w/ Expiry) + CLI Keygen** | ❌ | ✅ | ✅ |
 | **Gumroad License Verification (Refund Checks, Activation Limit) + Feature Gating** | ❌ | ✅ | ✅ |
-| **1-Click Zero-Crash PyInstaller Builder (`build_app.py`)** | ❌ | ✅ | ✅ |
+| **One-Command PyInstaller Builder (`build_app.py`)** | ❌ | ✅ | ✅ |
 | **Bilingual Interactive Sales Landing Page Template** | ❌ | ❌ | ✅ |
-| **Unlimited Client Projects & Team Seat License** | ❌ | Personal | ✅ **Studio / Agency** |
+| **Client Projects & Team Seats** | ❌ | Up to 2 devs, own products | ✅ Up to 10 devs, client work |
 
 👉 **[Try the Interactive Live Preview Here](https://ginmyself-spec.github.io/pyship-starter/)**  
 👉 **[Download Free Starter ($0) or Upgrade to PyShip-Kit Pro ($49 / $99)](https://siaojiemyself.gumroad.com/l/pyship-kit)**
