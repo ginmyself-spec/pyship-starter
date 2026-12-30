@@ -41,12 +41,14 @@ CI does not open a window. If you change the interface, run the app yourself and
 - Start the branch name with `fix/`, `docs/` or `feat/`, for example `fix/cancel-button`.
 - Write commit messages like the existing ones: a type, a colon and a short summary, for example `docs: add demo GIF to README`.
 - Follow the style of the code around your change. There is no formatter or linter to set up.
+- Follow PEP 8 and keep the change as small as the fix allows. Do not add new dependencies without discussing it in an issue first.
+- Before opening a pull request, open the demo window yourself and confirm Run and Cancel still work.
 
 ## 7. Licensing of contributions
 
 PyShip-Starter is released under the [MIT License](LICENSE), and your contribution will be too.
 
-Starter, Pro and Studio share some code, so your contribution may also be used in the paid editions. By opening a pull request, you confirm that you have the right to submit the code and agree to both points. There is nothing else to sign.
+Starter, Pro and Studio share some code, so your contribution may also be used in the paid editions, without additional consent or compensation. By opening a pull request, you confirm that you have the right to submit the code and agree to both points. If you do not agree, please do not submit the contribution; you are still welcome to open an issue instead. There is nothing else to sign.
 
 ## 8. Reporting problems
 
